@@ -164,6 +164,56 @@ const aficiones = [
             }
         ]
     },
+    //-- LIMPIEZA ENERGETICA
+    {
+        titulo: "Limpieza energética",
+        pagina: 0,
+        pages: [
+            {
+                text: `
+                    <h3>Ducha de descarga para limpieza energética</h3>
+                    <ul>
+                        <p><b>Duración:</b> 10-15 minutos</p>
+                        <p><b>Material:</b></p>
+                        <ul>
+                            <p><b>Sal marina gruesa:</b> 1 puñado generoso (unas 3 o 4 cucharadas soperas)</p>
+                            <p><b>Romero:</b> 2 ramitas frescas o 2 cucharadas soperas de romero seco</p>
+                            <p><b>Agua:</b> 1 litro para hervir el romero</p>
+                        </ul>
+                        <p><b>Preparación:</b> 10-15 minutos</p>
+                        <ul>
+                            <p>1º) Hierve el romero en 1 litro de agua durante 5 minutos, deja que temple y cuélalo en una jarra</p>
+                            <p>2º) Dúchate con tu jabón habitual</p>
+                            <p>3º) Con el grifo cerrado, frota suavemente la sal húmeda del cuello hacia los pies (evitando rostro y heridas) y aclárate con agua tibia</p>
+                            <p>4º) Como toque final, vierte la infusión tibia de romero desde los hombros hacia abajo y no vuelvas a enjabonarte</p>
+                        </ul>
+                    </ul>
+                `
+            },
+            {
+                text: `
+                    <h3>Baño de descarga para limpieza energética</h3>
+                    <ul>
+                        <p><b>Duración:</b>  20-30 minutos (Relajante)</p>
+                        <p><b>Material:</b></p>
+                        <ul>
+                            <p><b>Sal marina gruesa:</b> 1 taza de 250 g</p>
+                            <p><b>Romero:</b> 4 o 5 ramitas frescas o 4 cucharadas soperas de romero seco</p>
+                            <p><b>Agua:</b> 1,5 litros para la infusión concentrada (Puedes meter el romero seco en una bolsita de tela dentro de la bañera para no atascar el desagüe)</p>
+                        </ul>
+                        <p><b>Preparación:</b> 10-15 minutos</p>
+                        <ul>
+                            <p>1º) Prepara una infusión concentrada hirviendo el romero 10 minutos en 1,5 litro de agua y cuélala</p>
+                            <p>2º) Llena la bañera con agua tibia-caliente, disuelve la taza de sal marina removiendo con la mano y añade el líquido colado del romero</p>
+                            <p>3º) Sumérgete de 15 a 20 minutos respirando profundo y relajando los músculos</p>
+                            <p>4º) Al terminar, date un aclarado rápido de 1 minuto en la ducha solo con agua tibia para retirar el exceso de sal de la piel</p>
+                        </ul>
+                        <p>(Nota de precaución: tanto en la ducha como al salir de la bañera, ten cuidado de no resbalar con la sal disuelta y aplica crema hidratante después si notas la piel algo seca)</p>
+                    </ul>
+                `
+            },
+        ]
+    },
     //-- GYM
     {
         titulo: "Gym",
