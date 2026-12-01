@@ -18,7 +18,7 @@ const viajeCroacia = {
   medios: [
     { type: "image", src: "https://i.postimg.cc/L8dSf6GL/IMG-20260829-182218-024.webp"},
     { type: "image", src: "https://i.postimg.cc/8z8GWPxL/IMG-20260829-182657-297.webp"},
-    { type: "video", src: "https://streamable.com/e/nn3c0o"},
+    { type: "video", src: "https://jumpshare.com/embed/rVQkodg71HVq3qgkAeru"},
     { type: "image", src: "https://i.postimg.cc/9FsmpBwm/IMG-20260829-183951-622.jpg"},
     { type: "image", src: "https://i.postimg.cc/SR76rKDR/IMG-20260829-185044-371.jpg"},
     { type: "video", src: "https://streamable.com/e/ypi6ve"},
@@ -28,7 +28,7 @@ const viajeCroacia = {
     { type: "image", src: "https://i.postimg.cc/TYBd9c52/IMG-20260829-193748-831.webp"},
     { type: "image", src: "https://i.postimg.cc/Xqcf8vQv/IMG-20260829-193919-542.webp"},
     { type: "image", src: "https://i.postimg.cc/t40bPC86/IMG-20260829-194322-038.jpg"},
-    { type: "video", src: "https://streamable.com/e/u0y72g"},
+    { type: "video", src: "https://jumpshare.com/embed/hSKB2phAXik3hGMEAti2"},
     { type: "video", src: "https://streamable.com/e/xabadl"},
     { type: "image", src: "https://i.postimg.cc/26jdm57k/IMG-20260830-141728-463.jpg"},
     { type: "image", src: "https://i.postimg.cc/j5q6Kj4b/IMG-20260830-142002-995.jpg"},

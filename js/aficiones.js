@@ -34,7 +34,7 @@ const aficiones = [
                     </p>
                 `
             },
-            {video: "https://streamable.com/e/v622yt"}
+            {video: "https://jumpshare.com/embed/XofEuvuFhYnlZyX2Svj2"}
         ]
     },
     //-- 5 MIN PLANCHA ABDOMEN
@@ -706,7 +706,7 @@ const aficiones = [
             {img: "https://i.postimg.cc/qqQxLmWh/natacion.png"},
             {
                 text: `<p><b>Vídeo sobre mí haciendo natación:</b></p>`,
-                video: "https://streamable.com/e/68701l"
+                video: "https://jumpshare.com/embed/XK7jEQ7GQZ7E6otm16IZ"
             }
         ]
     },
@@ -754,7 +754,7 @@ const aficiones = [
             {img: "https://i.postimg.cc/3rZ1YRN1/tirolinas.png"},
             {
                 text: `<p><b>Vídeo sobre mí en las tirolinas de Cercedilla:</b></p>`,
-                video: "https://streamable.com/e/haoavt"
+                video: "https://jumpshare.com/embed/u1Ygso4jTTWRggtJYjsy"
             }
         ]
     },
@@ -766,13 +766,13 @@ const aficiones = [
             {img: "https://i.postimg.cc/KYnt9RXH/fit-man-working-out-in-climbing-parcour-doing-pull-royalty-free-image-1600264048.avif"},
             {
                 text: `<p><b>Vídeo sobre mí haciendo calistenia:</b></p>`,
-                video: "https://streamable.com/e/sxi9v5"
+                video: "https://jumpshare.com/embed/4VHjlutzJaOjK196RR61"
             },
             {
                 text: `<p><b>Otros vídeos:</b></p>`,
-                video: "https://streamable.com/e/qqblmj"
+                video: "https://jumpshare.com/embed/vO3cPITBgqjb7We70Msu"
             },
-            {video: "https://streamable.com/e/mnmvpt"}
+            {video: "https://jumpshare.com/embed/VjlN30jYQYyfOLscVopL"}
         ]
     },
     //-- COCINA
