@@ -18,7 +18,7 @@ const viajeNoruega = {
   medios: [
     { type: "image", src: "https://i.postimg.cc/vTQjMG37/IMG-20261101-230600-928.webp"},
     { type: "image", src: "https://i.postimg.cc/Dwbx9Wn9/IMG-20261102-170136-482.jpg"},
-    { type: "video", src: "https://streamable.com/e/z6aipo"},
+    { type: "video", src: "https://yourimageshare.com/ib/dOyFqOP5ng"},
     { type: "image", src: "https://i.postimg.cc/1zrrSw23/IMG-20261102-190654-626.webp"},
     { type: "video", src: "https://streamable.com/e/jp6uzw"},
     { type: "image", src: "https://i.postimg.cc/rF4ZDhPP/IMG-20261102-191120-332.webp"},

@@ -24,7 +24,7 @@ const viajeGibraltar = {
     { type: "image", src: "https://i.postimg.cc/tTvMJ5b4/5.jpg"},
     { type: "image", src: "https://i.postimg.cc/DzFDM05n/6.jpg"},
     { type: "image", src: "https://i.postimg.cc/mggLZYHP/IMG-20210731-121213.png"},
-    { type: "video", src: "https://streamable.com/e/6edhiu"},
+    { type: "video", src: "https://yourimageshare.com/ib/4URrMDjMz5"},
     { type: "image", src: "https://i.postimg.cc/rmYTmmv5/7.jpg"},
     { type: "image", src: "https://i.postimg.cc/fWpZQV7N/8.jpg"},
     { type: "image", src: "https://i.postimg.cc/ZnBSymS2/9.jpg"},

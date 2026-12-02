@@ -24,7 +24,7 @@ const viajeSerbia = {
     { type: "image", src: "https://i.postimg.cc/hv6MhFX0/4.jpg"},
     { type: "image", src: "https://i.postimg.cc/bNS3Wv5V/5.jpg"},
     { type: "image", src: "https://i.postimg.cc/mgbVDSDJ/8.jpg"},
-    { type: "video", src: "https://streamable.com/e/kzucxi"},
+    { type: "video", src: "https://yourimageshare.com/ib/dAzhqNw0cr"},
     { type: "image", src: "https://i.postimg.cc/L6VBrZTT/9.jpg"},
     { type: "image", src: "https://i.postimg.cc/mr2J3PjZ/10.jpg"},
     { type: "image", src: "https://i.postimg.cc/857Y3xxq/11.jpg"},
@@ -53,7 +53,7 @@ const viajeSerbia = {
     { type: "image", src: "https://i.postimg.cc/59kStn62/28.jpg"},
     { type: "image", src: "https://i.postimg.cc/9F7ZQ26L/29.jpg"},
     { type: "image", src: "https://i.postimg.cc/9QP9ypFT/30.jpg"},
-    { type: "video", src: "https://streamable.com/e/y6x9px"},
+    { type: "video", src: "https://yourimageshare.com/ib/YepMSnr1Cr"},
     { type: "image", src: "https://i.postimg.cc/YCBg4VkM/31.jpg"},
     { type: "image", src: "https://i.postimg.cc/HxZQQ5F4/32.jpg"},
     { type: "image", src: "https://i.postimg.cc/ZqSpmzW1/33.png"},
@@ -537,8 +537,8 @@ const viajeSerbia = {
     { type: "image", src: "https://i.postimg.cc/HsCLW8wb/213.jpg"},
     { type: "image", src: "https://i.postimg.cc/0yk2DgHQ/214.jpg"},
     { type: "image", src: "https://i.postimg.cc/02dyz5nF/215.jpg"},
-    { type: "video", src: "https://streamable.com/e/mkigho"},
-    { type: "video", src: "https://streamable.com/e/iz0pjp"}
+    { type: "video", src: "https://yourimageshare.com/ib/vCjvwnFNAy"},
+    { type: "video", src: "https://yourimageshare.com/ib/9CLsfcoJyJ"}
   ]
 };
 
