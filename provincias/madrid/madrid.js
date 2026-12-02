@@ -35,7 +35,6 @@ const viajeMadrid = {
     { type: "image", src: "https://i.postimg.cc/1zGBL1fS/fdshfhs.png"},
     { type: "image", src: "https://i.postimg.cc/d1TpfH6c/IMG-KHHKKJFKDKSL.png"},
     { type: "image", src: "https://i.postimg.cc/tTVwcSkQ/gklsdhgkdh.png"},
-    { type: "image", src: "https://i.postimg.cc/0QJF4WfF/fdgdfghdf.png"},
     { type: "image", src: "https://i.postimg.cc/25tg2RQf/fgjgj.png"},
     { type: "image", src: "https://i.postimg.cc/cH82z9hZ/20151016-221703.jpg"},
     { type: "image", src: "https://i.postimg.cc/N0nZpq6Y/dfhdfs.png"},
@@ -53,15 +52,15 @@ const viajeMadrid = {
     { type: "image", src: "https://i.postimg.cc/hGLsHRfB/dfhhd.png"},
     { type: "image", src: "https://i.postimg.cc/0QJF4WfF/fdgdfghdf.png"},
     /* Junio 2017 */
-    { type: "video", src: "https://streamable.com/e/qi5ymd"},
+    { type: "video", src: "https://yourimageshare.com/ib/IvtLsMKI0h"},
     /* Agosto 2017 */
     { type: "video", src: "https://streamable.com/e/5f4ojb"},
     /* Diciembre 2021 */
-    { type: "video", src: "https://streamable.com/e/hg1038" },
+    { type: "video", src: "https://yourimageshare.com/ib/WxnuuFHWYS" },
     /* Octubre 2022 */
-    { type: "video", src: "https://streamable.com/e/lhzqto" },
+    { type: "video", src: "https://yourimageshare.com/ib/NSSe37XGpN" },
     /* Marzo 2023 */
-    { type: "video", src: "https://streamable.com/e/q2fwwj" },
+    { type: "video", src: "https://yourimageshare.com/ib/Qoo8nTmnPu" },
     /* Enero de 2025 - Evento Binance */
     { type: "image", src: "https://i.postimg.cc/rFCMSTZY/binance01.jpg"},
     { type: "image", src: "https://i.postimg.cc/kgg3KbbB/binance02.webp"},
@@ -234,11 +233,11 @@ const viajeMadrid = {
     { type: "image", src: "https://i.postimg.cc/HnhzWHv5/IMG-20260804-144055-411.webp"},
     /* Incendios forestales */
     { type: "image", src: "https://i.postimg.cc/265n1MZZ/IMG-20260804-144709-956.webp"},
-    { type: "video", src: "https://streamable.com/e/3lpa0i"},
-    { type: "video", src: "https://streamable.com/e/god3jo"},
-    { type: "video", src: "https://streamable.com/e/iro1tn"},
+    { type: "video", src: "https://yourimageshare.com/ib/oXXvROukEm"},
+    { type: "video", src: "https://yourimageshare.com/ib/X6pZlzAhdt"},
+    { type: "video", src: "https://yourimageshare.com/ib/2UU6R7sGZF"},
     /* Cine: Spiderman Brand New Day - 29 Julio 2026 */
-    { type: "video", src: "https://streamable.com/e/ui74pv"},
+    { type: "video", src: "https://yourimageshare.com/ib/houkymb3BT"},
     { type: "image", src: "https://i.postimg.cc/9MTJpzpJ/IMG-20260804-175735-633.jpg"},
     { type: "image", src: "https://i.postimg.cc/bJb3TdT6/IMG-20260804-175934-246.jpg"},
     { type: "image", src: "https://i.postimg.cc/xCHtRqR5/IMG-20260804-180007-552.jpg"},
@@ -257,11 +256,11 @@ const viajeMadrid = {
     { type: "image", src: "https://i.postimg.cc/tC2JTkjw/IMG-20260804-190125-287.jpg" },
     { type: "image", src: "https://i.postimg.cc/FsDzRp46/IMG-20260804-190331-950.jpg" },
     /* Post incendios forestales sierra oeste Madrid */
-    { type: "video", src: "https://streamable.com/e/bm0nmv" },
+    { type: "video", src: "https://yourimageshare.com/ib/Hl8MrUFGCh" },
     /* Fiesta Madriz Madrid Bajos Argüelles */
     { type: "image", src: "https://i.postimg.cc/x1gb21Qy/Madriz-Madrid-Rock-Bar.png"},
     /* Por el monte de El Pardo (Madrid) - 11/08/2026 */
-    { type: "video", src: "https://streamable.com/e/jybx0m"},
+    { type: "video", src: "https://yourimageshare.com/ib/ipgUQEo7kg"},
     /* Eclipse solar 2026 */
     { type: "image", src: "https://i.postimg.cc/kMjYy9rr/hgfjgvj.png"},
     { type: "image", src: "https://i.postimg.cc/pXpGG7vs/IMG-20260812-203135489-HDR.jpg"},
@@ -270,27 +269,27 @@ const viajeMadrid = {
     { type: "image", src: "https://i.postimg.cc/fTJ22Fs2/IMG-20260812-202852535-HDR.jpg"},
     { type: "image", src: "https://i.postimg.cc/nVdS1xyW/IMG-20260812-WA0008-2.jpg"},
     /* Día en Villamantilla - 31 AGO 2026 */
-    { type: "video", src: "https://streamable.com/e/2mv05s"},
+    { type: "video", src: "https://yourimageshare.com/ib/TVf6kb78GY"},
     { type: "image", src: "https://i.postimg.cc/k44SzytP/IMG-20260903-195457-386.webp"},
     /* Septiembre 2026 */
     { type: "image", src: "https://i.postimg.cc/s2kBmYXg/IMG-20261004-184031-035.webp"},
-    { type: "video", src: "https://streamable.com/e/y56hh9"},
+    { type: "video", src: "https://yourimageshare.com/ib/35fDuilar4"},
     { type: "image", src: "https://i.postimg.cc/Pr7d1tJ4/IMG-20261004-190732-248.webp"},
     { type: "image", src: "https://i.postimg.cc/qMFp2kqG/IMG-20261004-190842-963.webp"},
-    { type: "video", src: "https://streamable.com/e/ky48rg"},
-    { type: "video", src: "https://streamable.com/e/h016im"},
+    { type: "video", src: "https://yourimageshare.com/ib/G9Ne0RTioL"},
+    { type: "video", src: "https://yourimageshare.com/ib/Vxxp3dkqni"},
     { type: "image", src: "https://i.postimg.cc/SsSBw5js/IMG-20261004-191145-949.jpg"},
     { type: "image", src: "https://i.postimg.cc/1tmkLT44/IMG-20261004-191221-317.webp"},
     /* Octubre 2026 */
     { type: "image", src: "https://i.postimg.cc/mDB7s816/IMG-20261012-172207-209.jpg" },
-    { type: "video", src: "https://streamable.com/e/nlpfdb" },
+    { type: "video", src: "https://yourimageshare.com/ib/YxFROQ6f99" },
     { type: "image", src: "https://i.postimg.cc/65KDbJR8/IMG-20261018-143713-390.jpg" },
     { type: "image", src: "https://i.postimg.cc/HsmfvD5n/IMG-20261018-143742-420.jpg" },
     { type: "image", src: "https://i.postimg.cc/44VD1NKt/IMG-20261018-143956-442.jpg" },
     { type: "image", src: "https://i.postimg.cc/02vLXRmK/IMG-20261018-144028-237.webp" },
     { type: "image", src: "https://i.postimg.cc/kMK0yXVx/IMG-20261018-144145-374.webp" },
-    { type: "video", src: "https://streamable.com/e/67n9dc" },
-    { type: "video", src: "https://streamable.com/e/bjrr2l" },
+    { type: "video", src: "https://yourimageshare.com/ib/QMnTXLmzlk" },
+    { type: "video", src: "https://yourimageshare.com/ib/9tOD0GDfLa" },
     { type: "image", src: "https://i.postimg.cc/ryxB9FdV/IMG-20261018-144814-164.jpg" },
     { type: "image", src: "https://i.postimg.cc/kMK0yXVt/IMG-20261018-144905-381.webp" },
     { type: "image", src: "https://i.postimg.cc/ZYpGLK9B/IMG-20261018-144944-545.webp" },

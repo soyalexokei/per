@@ -34,7 +34,7 @@ const aficiones = [
                     </p>
                 `
             },
-            {video: "https://jumpshare.com/embed/XofEuvuFhYnlZyX2Svj2"}
+            {video: "https://yourimageshare.com/ib/OLa9Nx3Vvw"},
         ]
     },
     //-- 5 MIN PLANCHA ABDOMEN
@@ -292,7 +292,7 @@ const aficiones = [
         pagina: 0,
         pages: [
             {img: "https://i.postimg.cc/50ZcKRcH/1.jpg"},
-            {video: "https://streamable.com/e/mdw08o"},
+            {video: "https://yourimageshare.com/ib/vtgel4L27E"},
             {img: "https://i.postimg.cc/tg4Hs6tg/2.jpg"},
             {img: "https://i.postimg.cc/cJkGwJXB/3.jpg"},
             {img: "https://i.postimg.cc/ydJ4PzG4/4.jpg"},
@@ -394,6 +394,7 @@ const aficiones = [
             {img: "https://i.postimg.cc/BQz1tf0f/IMG-20261004-190448-378.webp"},
             {img: "https://i.postimg.cc/vHK6Dwsd/IMG-20261004-190617-327.webp"},
             {img: "https://i.postimg.cc/HssMhF3m/kdsjfndisolkghdsj.png"},
+            {video: "https://yourimageshare.com/ib/kn9uR4Ipr6"},
         ]
     },
     //-- COCHES
@@ -706,7 +707,7 @@ const aficiones = [
             {img: "https://i.postimg.cc/qqQxLmWh/natacion.png"},
             {
                 text: `<p><b>Vídeo sobre mí haciendo natación:</b></p>`,
-                video: "https://jumpshare.com/embed/XK7jEQ7GQZ7E6otm16IZ"
+                video: "https://yourimageshare.com/ib/laglK0JujT"
             }
         ]
     },
@@ -754,7 +755,7 @@ const aficiones = [
             {img: "https://i.postimg.cc/3rZ1YRN1/tirolinas.png"},
             {
                 text: `<p><b>Vídeo sobre mí en las tirolinas de Cercedilla:</b></p>`,
-                video: "https://jumpshare.com/embed/u1Ygso4jTTWRggtJYjsy"
+                video: "https://yourimageshare.com/ib/qGPXODKFeW"
             }
         ]
     },
@@ -766,13 +767,13 @@ const aficiones = [
             {img: "https://i.postimg.cc/KYnt9RXH/fit-man-working-out-in-climbing-parcour-doing-pull-royalty-free-image-1600264048.avif"},
             {
                 text: `<p><b>Vídeo sobre mí haciendo calistenia:</b></p>`,
-                video: "https://jumpshare.com/embed/4VHjlutzJaOjK196RR61"
+                video: "https://yourimageshare.com/ib/oihubodTzq"
             },
             {
                 text: `<p><b>Otros vídeos:</b></p>`,
-                video: "https://jumpshare.com/embed/vO3cPITBgqjb7We70Msu"
+                video: "https://yourimageshare.com/ib/381waVuIQV"
             },
-            {video: "https://jumpshare.com/embed/VjlN30jYQYyfOLscVopL"}
+            {video: "https://yourimageshare.com/ib/GDgf5Dbp8G"}
         ]
     },
     //-- COCINA
